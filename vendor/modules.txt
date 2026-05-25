@@ -182,8 +182,8 @@ github.com/fsnotify/fsnotify/internal
 # github.com/go-asn1-ber/asn1-ber v1.5.8-0.20250403174932-29230038a667
 ## explicit; go 1.13
 github.com/go-asn1-ber/asn1-ber
-# github.com/go-chi/chi/v5 v5.2.5
-## explicit; go 1.22
+# github.com/go-chi/chi/v5 v5.3.0
+## explicit; go 1.23
 github.com/go-chi/chi/v5
 # github.com/go-ldap/ldap/v3 v3.4.13
 ## explicit; go 1.24.0
