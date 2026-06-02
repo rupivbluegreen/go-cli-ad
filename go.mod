@@ -160,5 +160,5 @@ require (
 	golang.org/x/net v0.53.0 // indirect
 	golang.org/x/sys v0.43.0 // indirect
 	golang.org/x/text v0.36.0 // indirect
-	modernc.org/sqlite v1.50.1
+	modernc.org/sqlite v1.51.0
 )
